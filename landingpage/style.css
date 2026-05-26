@@ -32,3 +32,122 @@ body {
   text-decoration: none;
   font-size: 18px;
 }
+
+.bluesection{
+    background: #1F2937;
+}
+
+.hero-image{
+    gap: 30px;
+    padding: 10px 60px;
+    background-color: darkgray;
+    color: white;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 2 1 1;
+}
+
+.hero{
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 64px 128px;
+}
+
+.hero-text{
+    color: white;
+}
+
+.hero button{
+    background: #3882F6;
+  color: white;
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 8px 24px;
+  margin: 10px;
+}
+
+.info{
+    align-items: center;
+    justify-content: center;
+    padding: 48px 128px;
+    text-align: center;
+}
+
+.cards{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card-image{
+    border: 3px solid #3882f6;
+    border-radius: 12px;
+    width: 120px;
+    height: 120px;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    max-width: 150px;
+    flex-direction: column;
+}
+
+.quote{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: lightgrey;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 40px;
+    font: #1f2937;
+    font-weight: 900;
+    font-size: 36px;
+}
+
+.quote-author{
+    text-align: right;
+    display: block;
+    width: 100%;
+    padding-right: 100px;
+}
+
+.cta-box{
+    display: flex;
+    background-color: #3882f2;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    padding: 32px 64px;
+    margin: 0 128px;
+}
+
+.cta{
+    padding: 48px 0;
+}
+
+.cta-box button {
+  background: #3882F6;
+  color: white;
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 8px 24px;
+  margin: 10px;
+}
+
+.footer{
+    display: flex;
+    background-color: #1f2937;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    color: #F9FAF8;
+}
